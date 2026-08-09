@@ -40,12 +40,24 @@ const roles : Role[] = [
   {
     companyImage: '/microsoft.png',
     companyName: 'Microsoft',
-    roleName: 'SWE Intern',
+    roleName: 'Software Engineer',
+    datesInvolved: 'March 2025 - Current',
+    details: [
+      'Full-stack engineer working on the Agentic Security Data Platform for Microsoft Defender and Sentinel.',
+      'Building AI-powered developer tools for Microsoft Sentinel that have accelerated data ingestion pipeline development - contributing to an 82% increase in ingestion and approximately $1.85M in additional FY26 revenue.',
+      'Kickstarted four initiatives via hackathons and helped deliver all of them end-to-end, including leading development for the front-end and harness of the portal\'s data onboarding agent.',
+      'Additionally, I worked previously as a Front-End developer in Case Management for Microsoft Defender Portal, delivering GA features across 6 key product areas, spearheaded development for the linked objects feature, and recieved a promotion within the first 6 months.'
+    ],
+  },
+  {
+    companyImage: '/microsoft.png',
+    companyName: 'Microsoft',
+    roleName: 'Software Engineering Intern',
     datesInvolved: 'May 2024 - Aug 2024',
     details: [
-        '12 week internship working on the Unified Security Operations Center (1SOC) team.',
+        '12 week internship working on Microsoft Defender Portal.',
         'In that time, I pioneered the first Copilot features in Microsoft Sentinel by building and optimizing Retrieval Augmented Generation (RAG) pipelines. Doing so required me leading cross-functional collaboration with two international teams and Microsoft R&D to establish key development guidelines.',
-        'Additionally, while talking to the research team, I realized there was an opportunity to improve the current Copilot skill development process. As a result, I took the initiative to create an automated testing system that leveraged advances in automated fact-checking and natural language processing, reducing skill evaluation time by 97% and increasing monitoring accuracy by 42%.'
+        'Additionally, while talking to the research team, I realized there was an opportunity to improve the current Copilot skill development process. As a result, I took the initiative to create an automated skill eval system that leveraged advances in automated fact-checking and natural language processing, reducing skill evaluation time by 97% and increasing monitoring accuracy by 42%.'
     ],
   },
   {
@@ -65,7 +77,7 @@ const roles : Role[] = [
   {
     companyImage: '/microsoft.png',
     companyName: 'Microsoft',
-    roleName: 'SWE Intern',
+    roleName: 'Software Engineering Intern',
     datesInvolved: 'May 2023 - Aug 2023',
     details: ['12 week internship with the Microsoft Sentinel team.',
     'Led the development and testing efforts for the React migration of the Continuous Integration feature in Microsoft Sentinel.',
@@ -79,7 +91,14 @@ const roles : Role[] = [
     datesInvolved: 'May 2022 - Aug 2022',
     details: ['Completed a 12-week internship focused on building a serverless automation tool for Microsoft Sentinel.', 
     'Led the backend development using Azure Durable Functions, Cosmos DB, and the Twilio API.', 'Furthermore, as part of the PM portion of my internship, I conducted product research and competitive analysis to create customer personas, mock-ups, and product specifications.'],
-  } 
+  }, 
+  {
+    companyImage: '/codeSchool.png',
+    companyName: 'The Coder School',
+    roleName: 'Code Coach',
+    datesInvolved: 'May 2019 - Dec 2019',
+    details: ['Provided private coding instruction for Python and led three one-week long camps for Python and Scratch.']
+  }
 ];
 
 const education: Role[] = [
@@ -90,7 +109,7 @@ const education: Role[] = [
     datesInvolved: 'Aug 2020 - Dec 2024',
     details: [
         "Honors: Cum Laude",
-        "GPA: 3.67 / 4.0", 
+        "GPA: 3.7 / 4.0", 
         "Awards: National Hispanic Merit Scholar, Raymond Ideas Challenge Finalist", 
         "Relevant Coursework: Recommendation Systems and Natural Language processing, Machine Learning, Cloud Computing, Programming Languages"],
   }
@@ -123,15 +142,14 @@ const About = () => {
                                 <Text fontSize={["3xl", "5xl"]} className="text-[#332216]">
                                     I am a{' '}
                                     <span className="text-[#59772F] font-semibold">Software Developer</span>{' '}
-                                    with a diverse and dynamic skill set
+                                    with a diverse and dynamic skill set.
                                 </Text>
                                 <Text fontSize={["lg", "xl"]} className="text-[#332216] font-semibold mt-4 leading-7">
                                     Over the last 12 years, I’ve gone from scavenging Radio Shack for small Arduino projects
-                                    to gaining hands-on experience with cloud-native systems, full-stack development, and
-                                    AI-driven applications. 
+                                    to gaining hands-on experience with AI harness engineering, cloud-native systems, and full-stack development.
                                 </Text>
                                 <Text fontSize={["lg", "xl"]} className="text-[#332216] font-semibold mt-4 leading-7">
-                                    These days, I'm working with Microsoft as a Software Engineer, building scalable, AI-powered security tools that help teams detect threats, respond faster, and effectively protect large-scale critical cloud systems.
+                                    These days, I'm at Microsoft helping build the agentic security data platform - developing AI tools and platform integrations that empower teams to ingest the data required for their security operations quicker and more reliably than ever before.
                                 </Text>
                             </Box>
                         </div>

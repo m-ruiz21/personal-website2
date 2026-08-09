@@ -41,7 +41,7 @@ const HomeIntro = () => {
                 <Box as="span" fontWeight="500" ml={2}>
                     <Typewriter
                         options={{
-                          strings: ['software developer', 'coffee enthusiast', 'sports fanatic', 'foodie', 'stat geek', 'gym bro', 'fiance', 'fighting texas aggie'],
+                          strings: ['software developer', 'harness engineer', 'fighting texas aggie', 'sports fanatic', 'stat geek', 'foodie', 'coffee enthusiast'],
                           autoStart: true,
                           loop: true,
                         }}
